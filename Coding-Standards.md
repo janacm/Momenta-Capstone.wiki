@@ -10,6 +10,9 @@ Commenting
 Class Names
 * CamelCase 
 
+XML Properties
+* Use_underscores
+
 Readability
 * Define constants with logical naming convention 
 
