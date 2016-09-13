@@ -1,3 +1,223 @@
+
+##Meeting 14: August 17
+**What was accomplished during the last sprint?**
+
+* Joe
+  * Work done
+    * l10n
+    * Did pull request
+  * Next step
+    * Coordinate with vedha for awards
+* Nnamdi
+  * Work done
+    * Trends
+  * Next step
+    * Experiment with Dashboard 
+* Khalid
+  * Work Done
+    * Polished up the Add new task by finishing the fab work and overall made the activity look better. 
+    * Havent been able to push my commits cause of some circle ci issues so im gonna hold off on that and work with nnamdi to get things sorted.
+  * Next Step
+    * Fix a couple of bugs from the issues relating to my work and other tasks if possible. 
+    * Work on trends with Nnamdi
+* Vedha
+  * Created another variation for the gamifications that I have tried to incorporate. 
+* Janac
+  * Next step 
+    * Inspirational quotes, Publishing to app store 
+    * Devops, continous deployment
+    * Create a momenta gmail account 
+    * Will be picking up more work next semester
+* Ali
+  * Work done
+     * Solved DB issues
+  * Next steps
+    * Migrating documentation to github wiki 
+    * Will be picking up more work next semester
+
+
+##Meeting 13: August 3
+**What was accomplished during the last sprint?**
+
+* Joe
+  * Work done
+    * User session (only show the current user's info), related to updated DB 
+  * Next step
+    * l10n, will do pull request soon
+* Nnamdi
+  * Work done
+    * add to autocomplete
+    * Do not disturb
+    * Required a lot of logic to become functional
+    * Visualizations for progress bar (circle)
+  * Next step:
+    * View and Edit activityKhalid
+* Khalid
+  * Work Done
+    * Alternative for add activity screen 
+  * Next step: 
+    * Finishing up stuff
+    * Working with Nnamdi 
+* Vedha
+  * Work done
+    * Researching alternatives for wave progress bar
+  * Next step
+    * Pull data and represent data in that form 
+* Janac
+  * Work done
+    * https://play.google.com/store/apps/details?id=com.xxmassdeveloper.mpchartexample
+    * Zenhub, Collecting Capstone Info
+  * Next steps
+    * Inspirational quotes, Publishing to app store 
+    * Devops, continous deployment
+    * Create a momenta gmail account 
+
+
+##Meeting 12: July 20
+**What was accomplished during the last sprint?**
+
+* Joe
+  * Work on Login
+  * Next step: Set up user session, update database for gamification, l10n 
+* Nnamdi 
+  * Progress bar
+  * Next step: add to autocomplete
+* Vedha
+  * Gamification award screens 
+  * Next step: Pull data and represent data in that form 
+* Khalid
+  * Alternative for add activity screen 
+  * Following pattern from Todoist
+  * Next step: Polish up code for that screen, FAB stuff, glitches. 
+* Janac
+  * Zenhub, Collecting Capstone Info
+  * Next steps: Inspirational quotes, Publishing to app store, work with gamification, graphing, and visualization 
+
+* Notes
+  * Dashboard
+  * Profile page, which has login, signout, picture etc. 
+  * Dashboard isn't necessary at this point 
+
+
+
+##Meeting 11: July 6
+**What was accomplished during the last sprint?**
+
+* Joe
+  * Coordinate with Janac about login stuff
+* Nnamdi & Khalid
+  * Gonna meet up with Khalid and do UI/UX
+* Vedha 
+  * Needs to push to Autocomplete to master
+  * Add to wiki 
+  * If tests fail we'll all troubleshoot
+  * Full-stack ping 
+* Janac
+  * Full-stack ping 
+  * Use Jcoll's networking doc 
+  * Finish login 
+* Ali
+  * Will be handling wiki and documents 
+
+
+
+##Meeting 10: June 22
+**What was accomplished during the last sprint?**
+
+* Joe
+  * Network API class
+  * Able to detect connection
+  * Can use this to figure out what to do when phone goes offline 
+  * Client side
+  * Connection management, need to test pinging through full stack
+* Nnamdi 
+  * Progress circle for activities, 
+  * Improved idea for showing goal progress 
+* Vedha
+  * "Autocomplete is finished, but its buggy so I'll perfect it by the end of this week"
+  * Are you using recommendation API or just history 
+* Janac
+  * Oauth2
+  * Will send tutorials/resources to Nnamdi/joe
+
+
+##Meeting 9: June 8
+
+**What was accomplished during the last sprint?**
+
+* Janac
+  * Got basic auth working on Eve
+  * Need to bring into android 
+  * https://github.com/nicolaiarocci/eve/tree/develop/examples
+  * http://python-eve.org/authentication.html
+  * Contacted Miguel, Liam, Ali, Vedha
+  * Fixing Android studio and Git issues
+* Joe
+  * Helper class for wifi data connection
+  * Post request which pushes the whole android db to mongodb
+* Nnamdi & Khalid
+  * We can now add time from the screen popup
+  * Slider has been integrated 
+* Vedha
+  * Spent time on figuring out Login
+  * Not a layout issues, manifest issue
+
+* Code review using Github; Make a pull request, and then DO NOT merge. Just close the page. 
+
+
+##Meeting 8: May 25
+
+**What was accomplished during the last sprint?**
+
+* Joe
+  * Fixed the CI build
+  * Update to android studio caused gradle changes 
+  * Looking into faster build times
+* Nnamdi & Khalid
+  * Revamped UI
+  * Added text-resizing framework
+  * http://www.materialup.com/posts/team-management-concept
+
+##Meeting 7: March 17
+
+* **Objectives for today:**
+  * Hello world ping through whole stack
+    * Ali, Joe
+    * Can send HTTP request from android 
+  * Authentication on OAuth 
+    * Janac, Nnamdi
+    * Google Sign-in vs OAuth
+    * RESTapi option
+  * Sorting list
+    * Where to put the UI elements
+  * Finalize db schema
+    * Janac, Nnamdi
+    * User, email, names, etc. 
+    * Send local DB as JSON to MongoDB 
+    * Synchronization 
+      * Needs to update all clients on any change
+      * And on change of the db, all clients get updated
+        * How to do this? Have a listener for the db changes?
+      * Battery drain? 
+    * LocalDB requesting to the mongodb 
+      * Same structure
+      * Janac, Nnamdi
+    * Khalid
+      * Logging time for specific activity
+      * Started on selecting the tasks for each activity, setting up onclick
+      * Will be working on individual tasks 
+  * Stuff accomplished during this meetup
+    * Nnamdi
+      * Fixed the null pause bug 
+    * Khalid
+      * Fixing up git issues
+      * Solved, learned to use git bash
+    * Joe & Ali
+      * The get request works. We fetched some data from the people collection and displayed it in a toast
+    * Vedha
+      * OAuth Research
+
+
 ##Meeting 6: March 12
 
 * **Objectives for today:**
