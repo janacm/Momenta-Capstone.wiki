@@ -1,3 +1,55 @@
+##Meeting 6: March 12
+
+* **Objectives for today:**
+  * Get everyone set up on backend environment, python, eve etc. 
+    * http://code.tutsplus.com/tutorials/building-rest-apis-using-eve--cms-22961
+  * Decide bug tracking 
+  * Log screen 
+  * Task detail screen
+  * Add Miguel to the github repo so he can pick up apks from circle ci 
+  * Full stack ping 
+  * Adding tests 
+  * Make sure everyone has a task to work on
+    * Joe
+      * Interval notification
+      * Full stack hello world ping 
+    * Khalid
+      * Dashboard screen 
+    * Nnamdi
+      * Task detail screen
+    * Vedha
+      * Oauth
+    * Janac
+      * Oauth 
+    * Ali
+      * Python eve server - done
+      * GET/POST for Android studio
+
+* Attendance 
+  * Joe, Nnamdi, Janac, Ali 
+  * Vedha, Khalid working remotely
+
+
+##**Meeting 5: March 3**
+
+* Highest priority tasks
+  * Analysis + status report
+  * Use case: Add task 
+  * Questions
+    * Local DB
+    * MongoDB 
+* Who’s working on what right now
+  * Joe: Version control, looking into testing  
+  * Nnamdi: Version control issues 
+  * Khalid: Start working on layout for main activity 
+  * Ali: Local DB 
+  * Janac: Android contacting DB  
+* Decisions made
+  * Should the user be required enter a time-goal along with each activity?
+    * Yes, If no time is given by the user, a default time shall be assigned to the activity
+
+
+
 ##**Meeting 4: February 18**
 **All-day coding session**
 
