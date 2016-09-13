@@ -1,3 +1,40 @@
+##**Meeting 4: February 18**
+**All-day coding session**
+
+* Backend
+  * Got Python server working, locally and on heroku
+  * Server can talk to MongoDB
+  * Realized there is issue with school firewall and MongoDB
+  * To do
+    * Use HTTP URL connection to send requests to server
+    * Setup REST API on server
+
+* Devops
+  * See testing channel on slack
+  * Heroku will deploy dev branch on every commit
+
+* Workflow
+  * Setup development branch on Github 
+  * Started using todo list on slack
+  * Feeling that trello would have been a better option than Taiga due to not having a simple to do list 
+    * We can still keep Taiga for the user stories 
+
+
+##**Meeting 3:February 10**
+We’re all going to meet for a full-day coding session on February 18th 
+
+Tasks
+
+* Ali: Start status report
+* Nnamdi: Bring notification screen into app
+  * Selendroid tutorial 
+* Janac: Setup Heroku python server 
+* Khalid: Start analysis report 
+* Vedha: Be able to teach us about MongoDB 
+  * Figure out what the DB needs to receive from the server
+* Joe: Figure out how to start making a test case on CircleCI 
+
+
 ##**Meeting 2: January 27**
 
 **Purpose of this meeting**
