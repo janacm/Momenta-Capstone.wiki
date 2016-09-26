@@ -1,4 +1,5 @@
-## Welcome to Momenta's Wiki
+**Welcome to Momenta**
+
 Momenta is an android based productivity app developed by Khalid Awil, Jonathan Coll, Ali El-Farou, Nnamdi Ibe, Janac Meenachisundaram, and Vedha Rajasegaran.
  
 _**“Distract people from their distractions, by momentarily taking them out of autopilot and reminding them of how they really want to spend their time”**_
