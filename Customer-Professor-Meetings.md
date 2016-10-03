@@ -36,7 +36,53 @@
 
 ##Professor Meeting 1: February 4
 
+* Open source
+  * Pros
+    * Employers can see it
+      * We can start it off as an open-source
+      * How sustainable it will be, maintability
+      * GPL
+        * We only want it to be open source for free,
+        * You can only use our GPL software if the rest of it is free
+      * Open-source MIT
+        * We think we get more value out of it being open source right now
+        * If at the end of the project we want it to to be a commerical venture then we can
+        * We can have both MIT and GPL
+        * (keep under impact assessment)
+    * Already set up
+    * Its free
+  * Cons
+    * Anyone can use the code
+    * More complicated revenue model
+* Closed Source
+  * Pros
+    * Easier revenue model
+    * Privacy, so we're safe from people stealing our idea
+  * Cons
+    * Have to pay for repos (84$/year)
+    * Might have to pay for CIRCLE-CI as well
+    * Employers can't see our code
+       * Solution: We could just bring a portfolio
+* Github Student Pack
+  * We're waiting on a response
+  * We can test it out on Circle-CI
 
+* Options
+  * We could put the app up for
+  * Because we said that there is
+  * We could buy shares at the end
+* For the purposes of our impact
+  * Right now its an MIT license amongst ourselves, but we're gonna keep it private
+  * By the end of it we will turn it into a commerical entity, and then bid for shares in the company
+  * Create a 1000 shares in the company, and 500 each
+    * Shares per month of work
+    * Shares for commission
+* Don't spend too much time thinking about this at the end of the year
+  * We just need to acknoledgement that we intend to create a commerical venture product at the end, and we all agreed to keep it confidential, and we all have a chance at the end of the year to have a discussion at the end about ownership
+* The only mistake we can make now in our careers is being afraid of making mistakes
+  * Try out things, and who cares if it doesn't work out
+  * We craftily cut Miguel out of the startup but we could change our mind about this later on
+  * "We're going to share equally for now" with no promises about how it will be shared
 
 ##Customer Meeting 1: January 27
 
