@@ -28,7 +28,47 @@
 
 ##Customer Meeting 3: February 24
 
+**What has been done since the last meeting?**
+  * Vedha
+    * Worked on heroku
+    * We have mongodb setup
+    * We just need to integrate the front end
+  * Nnamdi
+    * Working on android app
+    * Brought the notification feature to the app
+    * Has a prototype built
+    * It is a broadcast service
+    * Q: Memory usage
+      * You set the alarm, and android takes care of it
+  * Khalid
+    * Finishing up mock ups
+    * Testing out different tools (photoshop) for storyboarding, wireframing
+    * M: Don't spend too much time on prototyping
+      * Focus more on development, especially for the sake of the analysis report
+    * Analysis report
+    * High level architecture and db schemas**
+    * Use cases are pretty clear
+    * Deployment diagram to show all the components of the system, showing all the interfaces
+    * Use good tool for UML diagram: draw.io
+  * Joe
+    * Setting up the Circle-CI
+      * Now all the framework is there, we can add a test case
+      * Can have emulator for UI testing and also unit testing
+    * Started looking through settings screen
+    * Created instructions on how to create test cases
+  * Ali
+    * Started implementing various activities
+    * Starting the project status report
+    * Wants to discuss more UI questions
+  * Janac
+    * Issue with firewall
+      * Eduroam is very restrictive
+      * No workaround for this at the moment
 
+* TO-DO
+  * Pick a time to meet work on Analysis report
+  * Send to Miguel by Monday
+  * Meet on Wednesday
 
 ##Customer Meeting 2: February 10
 
