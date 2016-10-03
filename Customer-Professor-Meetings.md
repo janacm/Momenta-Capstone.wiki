@@ -32,9 +32,24 @@
 
 ##Customer Meeting 2: February 10
 
-
+**Feedback From Miguel:**
+* Requirements are Good
+  * Make sure not mix up the deliverables with customer reqs
+  * Device support
+  * Android Version Support
+    * Can implement
+    * Should be able to support 70% (NF Requirment)
+  * Have a wiki for how to add a method + test + selendroid
+    * Dev has to be clear for the team
+    * Develop from start to finish together
+  * The hello world for customer
+    * Good clean architecture
+    * Better to have one screen done full stack
+  * Check for QA report from circle ci
 
 ##Professor Meeting 1: February 4
+
+**How Should we License our Software?**
 
 * Open source
   * Pros
