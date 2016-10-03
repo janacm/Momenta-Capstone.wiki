@@ -20,7 +20,55 @@
 
 ##Customer Meeting 4: March 9
 
+* Class diagram
+  * Try to make something small at least
+* Database schema
+  * Need to finalize this
+* Prototype update
+  * Able to add tasks
+  * How do you like being able to add the time this way
+* What would be nice is
+  * To have a continuous integration, and deploying the apk
+  * Every time we meet
+    * In the release folder put APKs there
+    * Start doing this immediately
+    * This will help us with tracking, add a README file listing the changes
+  * Google app store ID
+    * Check if there's a way to hide it from the public
+* Settings
+  * You set your work day
+  * You set your interval
+  * Ringtone
+* Google event notifications
+  * Email,
+* Suggestions:
+  * Log screen
+    * Have input fields for the task title
+      * Goal time
+      * Pressing enter goes down to the next field, and pressing enter again adds the task
+    * Pressing the plus button causes the
+      * Modal window to pop up, if we want to add more info such as priority
+  * Sort activities, for example less time to more time
+  * Top Priority for front end is to have it so that touching the activity is
+* Import or export activities
 
+* Scrum Notes
+  * Joe
+    * Last week: not much
+    * Next: settings, log activity, set up the APK
+  * Vedha
+    * Next week: Figure out how to organize the database structure
+    * Miguel: Document the structure
+  * Khalid
+    * Next week: Working with Nnamdi and Ali, and investigating bugs
+  * Ali
+    * Last week: Focused on the deliverable
+    * Next week: Class diagram, screen flow, UI and core functionality
+  * Nnamdi
+    * Last week: Workign with Ali and Khalid
+    * Next week: Adding detail for specific activities
+
+**Decide on management tool by the end of this week**
 
 ##Professor Meeting 2: March 3
 
