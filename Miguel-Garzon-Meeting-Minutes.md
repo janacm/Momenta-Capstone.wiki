@@ -4,6 +4,70 @@
 
 ##Customer Meeting 7: March 30
 
+Feedback from APK
+* There is a bug when you enter an interval that doesn't have an hour
+  * If he doesn't put any hour value, just default to zero 
+* When you start the application, there are a bunch of pre-loaded tasks 
+  * Just destroy them 
+* The word fragment won't be there 
+* Visualization of activities, graphs charts next iteration 
+* Top priority
+  * Keep going on the testing, QA 
+
+Scrum
+* Vedha
+  * Last Week
+    * Added backend tests for server 
+  * Next Week
+    * Will push to git
+    * Will add Mock db so online/offline testing 
+  * Question
+    * Is it important to test if the server is down? No doesn't make sense 
+* Khalid
+  * Last Week
+    * Setting up QA presentation 
+    * Pushed some code for adding time to task
+    * Working on tests for that 
+    * Created framework for slider, but it is not linked yet 
+      * Miguel definately likes the slider for the time 
+  * Next Week
+    * Link the slider for the task
+    * And the UI/unit tests 
+* Nnamdi
+  * Last Week
+    * Adding test cases for view activities 
+    * We added unit test cases for the actually model 
+    * UI test
+    * Sorting by name, date created and last modified
+  * Next Week
+    * If we have two screens communicating, have a test that tests that link 
+    * Add an ascending/descending arrow should up after you filter 
+* Joe
+  * Last Week
+    * Working on testing add activity on the UI side
+    * Used Espresso for testing in the input 
+    * Tests are part of the build
+  * Next Week
+    * We should look into caching 
+    * Miguel
+      * We could have different targets, one for dev that doesn't have all the tests
+  * Next Week
+    * Finish up test cases for that activity 
+    * We should look into POSTing to the db 
+* Janac
+  * Last Week
+    * POST request, view activity, QA presentation 
+  * Next Week
+    * Working on QA presentation with Khalid
+
+QA presentation
+* Decide who is presenting
+* Be sure to mention CI, mention the number of test cases we have now and how many we will have at the end 
+* Show the gradle CAT during the presentation and show the test results html 
+* Send presentation to miguel before april 7 
+
+**Note: I forgot to mention yesterday that I would like to have the ability to delete an existing activity.**
+**Also, don't forget to remove the list pre-defined activities (the ones coming with a fresh installation).**
 
 
 ##Customer Meeting 6: March 23
