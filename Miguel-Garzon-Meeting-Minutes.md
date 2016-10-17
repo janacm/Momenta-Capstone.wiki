@@ -1,5 +1,98 @@
 ##Customer Meeting 8: April 6
 
+**Customer evaluation**
+* Hand in anytime between today and end of semester 
+ 
+To do
+* Missing the arrow to get the descending 
+* Keep it next to the sort icon (not in the popup)
+* Helps with layering the screen 
+
+**Scrum**
+* Nnamdi
+  * Last Week
+    * UI integration tests
+    * Delete button
+    * Removed fragment labels
+    * Removed default activities
+  * This Week
+* Joe
+  * Last Week
+    * Unit Testing
+    * Espresso Testing 
+  * This Week
+    * Complete Test cases
+* Ali
+  * Last Week
+    * Finished status report
+    * Populating stats fragment with graphs
+      * Graph View, NP Android chart
+      * Not many cases that deal with populating graphs within fragment
+  * This Week
+      * Getting graph onto fragment
+* Vedha
+  * Last Week
+    * Backend Tests 
+    * Getting the POST to work 
+  * This Week
+    * Auto-complete for entering activities 
+    * Login and OAuth2 
+* Khalid
+  * Last Week
+    * Testing edge cases
+    * Tests for different activities 
+    * Fixing merges
+    * Working on the add time slider
+* Janac
+  * Last Week
+    * Implementing Zenhub
+
+**Notes**
+* Input time 
+  * Calculator style input
+  * Keyboard input
+  * What should be the max time of hours 
+  * Should we have another 
+* Features
+  * Should think about repeating events 
+* QA 
+  * Unit testing 
+  * Espresso UI 
+  * Pretty much everything is tested 
+  * Stress testing
+* Code reviews 
+  * Tools to use beside Garett
+* Usability testing 
+  * Nielsen 
+* Add 400, 401 failure test cases for backend tests 
+* Customer creates several bugs that we fix every 
+  * Very involved in the process  
+* Change Miguel's UI class to SEG3125
+* Explain that mocks will be more useful later once we have more data 
+
+Miguel 
+* Weekly 
+* Day
+  * Per day is higher priority 
+* **Both day and weekly should be available**
+  * Think about someone who makes a list of task for the week on Sunday night for example. 
+* Team goals
+  * We create a goal for the team 
+* Milestones 
+  * Should we convert those to sprints
+* Make a plan for the summer 
+* May 16th or later for giving the APK for UI course (2nd assignment video tape eval) 
+  * Miguel is not teaching the course, Fadi Malek/Al Osman
+* Zenhub
+  * Can we add the other pipelines to the burndown 
+* Top priority feature  
+  * Login 
+    * How to handle offline login
+  * Visualization ,
+    * Fake data 
+    * Show what the functionalities you would offer at the end 
+
+**Samira - Add a timeline with the events that are to be completed over the summer. High level design, as to "have this done by october/november" so we can show it to the customer. Semester two we will focus on…"blah blah". Maybe add deadlines.**
 
 
 ##Customer Meeting 7: March 30
@@ -14,7 +107,7 @@ Feedback from APK
 * Top priority
   * Keep going on the testing, QA 
 
-Scrum
+**Scrum**
 * Vedha
   * Last Week
     * Added backend tests for server 
@@ -82,7 +175,7 @@ QA presentation
     * Export as a iCal file 
     * The user selects what the users want to export, most importantly the upcoming activities 
  
-Scrum meeting
+**Scrum meeting**
 * Joe 
   * Last Week
     * Worked with Ali to get the hello world ping done 
@@ -146,7 +239,7 @@ Other notes
 
 ##Customer Meeting 5: March 16
 
-Scrum meeting 
+**Scrum meeting **
 * Joe 
   * Last week 
     * Worked on settings to set interval time 
@@ -238,7 +331,7 @@ Scrum meeting
   * Top Priority for front end is to have it so that touching the activity is
 * Import or export activities
 
-* Scrum Notes
+* **Scrum Notes**
   * Joe
     * Last week: not much
     * Next: settings, log activity, set up the APK
