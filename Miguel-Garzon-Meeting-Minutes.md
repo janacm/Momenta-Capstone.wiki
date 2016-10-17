@@ -1,3 +1,38 @@
+##Customer Meeting 8: September 13
+
+* Should we keep dashboard? 
+  * Keep it for now 
+  * General overview of what more you need to do to complete the tasks 
+    * Overall completion of all goals 
+      * Sum of all deadlines - sum of all time towards goals 
+    * Motivational screen, "your close to the to the target!"  
+  * Janac: Have an option for changing the interval time from the popup screen 
+  * If we archive tasks, then I want an ability to see  
+  * JSON Export 
+    * Don’t need for now  
+  * Show goals in your Google calendar  
+  * Investigate  
+    * Ability to integrate with other apps 
+    * IFTTT (If This Than That) 
+  * Disable broken screens   
+* What do you need to start using the app?
+* Feedback  
+  * Awards screen is good 
+  * Bar instead of a circle bar graph would be  
+* Bug  (these have been added to zenhub) 
+  * Text overflow on add time screen (the title of the goal)  
+  * The label on the top of the select screen task has overflow 
+  * Fix layout of add new  
+  * Glitchy sign out   
+* Ideas 
+  * Level system  
+ 
+* **TO DO:** 
+  * Fix minor bugs 
+  * Investigate integration 
+
+
+
 ##Customer Meeting 8: April 6
 
 **Customer evaluation**
