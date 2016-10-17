@@ -10,8 +10,64 @@
 
 
 
-##Customer Meeting 5: Marc 16
+##Customer Meeting 5: March 16
 
+Scrum meeting 
+* Joe 
+  * Last week 
+    * Worked on settings to set interval time 
+    * Now setting the time actually works 
+    * APK: Make sure Miguel can access the builds
+  * Next week
+    * Hello world ping: will help on Android end 
+    * Blocked
+* Nnamdi
+  * Last Week
+    * Created the log screen with two lines of input 
+    * Added feedback for adding a task 
+  * Next Week
+    * One bug: When you're adding a date, it resets to zero or something
+    * Visualization of the tasks you have completed, histograms, graphs
+    * Find something that works well with mongodb 
+* Khalid 
+  * Last Week
+    * Worked on initial setup of the dashboard screen 
+    * Created a few mockups earlier in the 
+    * Slideshow by Miguel 
+  * Next Week
+    * Working with Nnamdi logging time screen 
+* Ali
+  * Last Week
+    * Backend, implemented and communicating with the server
+    * Looking into how we can use from Android 
+  * Next Week
+    * To start coding the implementation for access DB from Android 
+* Vedha
+  * LW 
+    * Handling the http requests 
+    * Organize the database schema 
+    * Hard coded basic authorization working 
+  * Next Week
+    * Finalize database schema 
+* Janac 
+  * Last Week 
+    * Getting the MongoDB actually working
+  * Next Week
+    * OAuth 
+    * How to push the local db to the MongoDB
+    * Finalize schema, gamification 
+
+* Next steps
+  * Logging the time first
+  * Sorting the list, filtering the list
+  * Priority 
+    * Very High, High, medium, low, very low
+
+* Miguel questions
+  * Look into UI level form validation 
+  * Not being able to enter invalid inputs
+  * By the next meeting have
+    * Authentication via OAuth 
 
 
 ##Customer Meeting 4: March 9
