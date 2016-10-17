@@ -6,8 +6,78 @@
 
 
 
-##Customer Meeting 6:March 23
+##Customer Meeting 6: March 23
 
+* Expecting 
+  * Clarified how to access APKs on circle CI
+  * Every Tuesday Miguel with load the APK
+* Tools
+  * Integrating with other APIs
+    * Google Docs and other APIs 
+  * Exporting features 
+    * Export as a iCal file 
+    * The user selects what the users want to export, most importantly the upcoming activities 
+ 
+Scrum meeting
+* Joe 
+  * Last Week
+    * Worked with Ali to get the hello world ping done 
+    * Displayed this in the app 
+  * Next Week  
+    * Not sure what to do next
+* Khalid
+  * Last Week
+    * Working on adding time for specific tasks 
+    * Thursday and Friday, extracts all the current tasks on 
+  * Next Week
+    * Working on slider during the coding session 
+* Nnamdi
+  * Last Week
+    * One bug got closed by inability to reproduce
+    * Added the 5 priorities levels 
+    * Offline DB (sql-lite) conversion to json 
+    * Max length of activity: 64 chars
+  * Next Week
+    * Add a description field 
+    * Started looking at sorting/filter by priority, time 
+    * Try moving data from local to persisitent
+* Ali
+  * Last Week
+    * Hello world ping with Joe
+    * Found a few things to try to POST data 
+    * Started status report 
+  * Next Week
+    * Continue on unfinished work
+* Vedha 
+  * Last Week
+    * Worked on Oauth
+    * There is a bug that needs to be fix
+  * Next Week
+    * Needs clarification 
+* Janac 
+  * Last Week
+    * Oauth, deciding technologies 
+  * Next Week
+    * Start implementing the new technologies
+    * QA presentation
+      * Show multi-layer testing (ui, business layer, data access (tests the DB connection)) 
+        * Load testing, system performance testing  
+        * Need to start testing for real 
+      * Liam will want to see how many tests are passing/failing, number of tests per component
+      * Data access layer level tests, can use unit tests here as well 
+      * Mock layers 
+
+To do, in order of priority 
+  * Focus for this week is testing 
+  * Sorting/filtering 
+  * Figure out persistency 
+  * Graphs, analysis trends 
+
+Other notes 
+  * Status report
+    * We gave Miguel a release 
+  * Check out other notes 
+    * https://github.com/swagger-api/swagger-ui
 
 
 ##Customer Meeting 5: March 16
