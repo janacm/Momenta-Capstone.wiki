@@ -1,3 +1,31 @@
+##Professor Meeting 3: March 23
+
+Is Miguel happy? 
+* If he's not using the app then, he's just a nice guy
+* Miguel should be using the app by now 
+  * We should be doing agile 
+    * It’s a combination for determination and will power	 
+    * J: We are having difficulty doing agile, since we have so many different parts working 
+  * We must release something to Miguel
+    * There is so many steps involved in just releasing a simple splash screen
+    * It doesn't matter if he's disappointed with the first thing we show him 
+      * It matters if he's disappointed with the last thing we show him 
+  * We need to start releasing apks to Miguel 
+    * This is when we are having real sprints 
+    * We need to define sprints; best to have 1 week sprints
+    * We should release measurable progress 
+* For the summer
+  * Don't use lose your momentum 
+  * Maybe you'll all take a break, but just increase the sprint size 
+* We should want to be done the project by the end of September, end of sprint 4 
+  * You'll be code complete by end of Sept 
+  * We will still have lots of testing, and scalability issues, and bug fixing etc. 
+* Are we worried about the project 
+  * Are there any team issues
+  * Are there any customer issues
+  * Do we know what we need to do for the QA presentation?
+
+
 ##Professor Meeting 2: March 3
 
 * Liam's questions
