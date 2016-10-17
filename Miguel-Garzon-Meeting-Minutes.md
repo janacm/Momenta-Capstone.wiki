@@ -1,4 +1,29 @@
-##Customer Meeting 8: September 13
+##Customer Meeting 10: September 29
+
+**Our update** 
+* Gave him updated APK 
+  * Fixed overflowing titles  
+  * Fixed sign out crash  
+* Has he used it? 
+  * No because his phone was broken, but will use it next week 
+ 
+**To do**
+  * Espresso Tests 
+    * Should be done 
+  * Dashboard 
+    * Have a logo 
+    * Summary of goals  
+    * Sum of deadlines - activity  
+  * Integration 
+    * Reverse calendar 
+      * Lets people see how busy he is  
+  * Working awards 
+  * 1 week sprints starting from the day we give Miguel APK 
+  * Make a website 
+    * Low priority 
+  * **Publish it privately on play store**
+  
+##Customer Meeting 9: September 13
 
 * Should we keep dashboard? 
   * Keep it for now 
