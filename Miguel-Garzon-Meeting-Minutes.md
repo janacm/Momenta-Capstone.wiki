@@ -1,3 +1,21 @@
+##Customer Meeting 11: October 6
+
+**Our Update** 
+* Nnamdi - Completed some unit tests around FireBase 
+* Vedha - Dashboard work done, completed for next week 
+* Janac - Worked on integration, will get more details. Also looked into the Play Store accounts 
+* Joe - Worked on visual tweaks for the log, awards 
+* Ali - Finishing Wiki
+ 
+**To-Do**
+* We need to look into code freeze date, discuss with Janac 
+* Complete tests - Unit, UI 
+* Establish tasks for remaining time left before end of semester 
+* Finalize QA strategy for presentation 
+* Dashboard screen work needs to be done, Awards as well 
+* Adding all documentation onto GitHub - continue doing it 
+
+
 ##Customer Meeting 10: September 29
 
 **Our update** 
