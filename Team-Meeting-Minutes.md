@@ -1,3 +1,30 @@
+##Meeting 15: September 13
+
+**Primary Goal: Get miguel to use the app**
+
+
+**Todo:**
+  * Provide the latest APK  (1)
+  * Requirement Gathering (Iteratively) (2)
+    * We haven’t been continuously gathering requirements from miguel
+    * We should all start using the app and find out what can be added/fixed
+    * UI evaluation with potential users (friends & family)
+    * Timesheets
+  * Activity based awards (3)
+  * Momenta account on gmail (1)
+  * Decide what we want to do with the dashboard (1)
+  * Onboarding (2)
+  * Finalizing the award section (1)
+  * Inspirational quotes for full screen takeover (3)
+  * Do research to implement long press button (2)
+  * Fix Award Screen (1)
+
+**Numbers beside task represent priority (1 highest, 3 Lowest)**
+
+**Create Sprint Dates:**
+* Sprint 1: Sept. 13 - Sept 20
+* Sprint 2: sept 20 - 27
+* Sprint 3: Sept 27 - October 4
 
 ##Meeting 14: August 17
 **What was accomplished during the last sprint?**
