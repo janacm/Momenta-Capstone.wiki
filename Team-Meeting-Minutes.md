@@ -1,4 +1,4 @@
-##Meeting 17: October 17
+##Meeting 18: October 17
 
 * Agenda:
   * Developer account
@@ -15,6 +15,31 @@
   * Non-goal tracking
   * What happens to a goal that has been completed or the deadline has expired?
     * The goals should be archived and the user be able to see these goals in order to track progress and review what they have accomplished
+
+##Meeting 17: October 3
+
+What is everyone working on?
+* Janac 
+  * Integrations
+* Vedha 
+  * Making progress on dashboard hope to be done by end of week
+* Jonathan 
+  * Did progress bar for activities...gonna test progress bar and debug
+* Khalid
+  * Working on the badges 
+* Nnamdi
+  * Testing new features
+* Ali
+  * Badges approved, keep making more
+  * Keep updating Wiki
+
+Outside of development:
+* Look into publishing on Google play store
+* Seek feedback from Miguel
+* Start looking into Presentation next month
+* Try testing the application with potential users
+  * More Heuristic Evaluations 
+
 
 ##Meeting 16: September 26
 
