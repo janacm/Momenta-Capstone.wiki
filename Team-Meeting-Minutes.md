@@ -1,3 +1,31 @@
+##Meeting 16: September 26
+
+* How far along are we?
+  * Group Consensus is the application is approximately 75% done
+* What still needs to be finished before the project is complete?
+  * Onboarding should be the next step.
+  * Testing needs to be done on new features
+    * Testing should also be done along the way while developing new features
+  * We must also complete MVP features before publishing app
+  * Complete Dashboard
+  * Finish awards
+* Next Steps
+  * Integrations
+  * Google Calendar
+    * Auto Scheduling (Google API)
+    * Reverse Calendar
+  * UI Implementations
+    * Badges
+    * "Done" button
+  * Sign-in feedback
+  * User information display
+* Features customer needs completed:
+  * Dashboard
+  * User encouragement
+  * Archive view
+  * Algorithm for overview of user progress
+
+
 ##Meeting 15: September 13
 
 **Primary Goal: Get miguel to use the app**
