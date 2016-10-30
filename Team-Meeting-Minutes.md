@@ -1,3 +1,21 @@
+##Meeting 17: October 17
+
+* Agenda:
+  * Developer account
+    * We need to create a developer account so that we can login and see how new features look and function
+  * Create a mock DataBase
+    * This is mainly for testing, we have to see how the DB is updating and ensure proper functionality
+    * We also have to create test cases to make sure data is being stored properly
+* To be Discussed:
+  * Screen Takeover issue
+    * If the user does not respond to the screen takeover, it continues to use the user's battery
+    * Potentially have a timeout feature that closes the screen takeover if a user has not responded in a certain amount of time
+  * UI improvements
+    * Continuously check how the UI can be improved
+  * Non-goal tracking
+  * What happens to a goal that has been completed or the deadline has expired?
+    * The goals should be archived and the user be able to see these goals in order to track progress and review what they have accomplished
+
 ##Meeting 16: September 26
 
 * How far along are we?
