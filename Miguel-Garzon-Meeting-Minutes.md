@@ -1,3 +1,34 @@
+##Customer Meeting 12: October 19
+
+* Update 
+  * Test cases 
+    * Almost done. Problem with mocking firebase, but solved now 
+  * Integration 
+    * Some progress with understanding API  
+  * Dashboard 
+    * Needs to be laid out  
+  * UI Testing 
+    * New android studio allows for recording test 
+  * Badges 
+    * Lower priority than fixing functionality bugs 
+* Push hard during reading week because its going to be way too hectic later 
+  * Have you been using the app 
+  * Waiting for the dashboard before starting to use it consistently 
+    * The reminders are working for him. Not that he's distracted by wastes of time, but too many things to do. Helps focusing on one task a time. 
+      * Was annoying at the beginning but less annoying over time 
+      * What would make it less annoying? 
+        * If we could configure alerts. Something less invasive. But for now focus on the functionality.  
+* Setup play store by EOD  
+* Code freeze after  
+  * Dashboard 
+    * Khalid and Vedha 
+  * Integration 
+    * Nnamdi and Janac 
+  * Builds and Tests pass  
+    * Joe (and everyone)  
+  * Stable version  
+  * Simple badges 
+
 ##Customer Meeting 11: October 6
 
 **Our Update** 
