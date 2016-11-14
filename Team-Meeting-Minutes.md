@@ -1,3 +1,29 @@
+##Meeting 19: November 7
+
+**Looking Ahead**
+
+Sprint 1: November 7 - November 14
+* Review Zenhub
+* Auto-Complete feature
+* Archive
+* Over Snoozing
+* UI Tests
+  * Dashboard
+  * Awards
+* Unit Tests
+
+Sprint 2: November 14 - December 5
+* Code Cleanup: Remove Unused Libraries
+* Upgrade to William chart
+* Award Badges
+* 'Seek Bar' alignment
+* Onboarding
+
+**Beyond Capstone**
+* Public Release
+* Design a website
+* Post capstone meetings
+
 ##Meeting 18: October 17
 
 * Agenda:
