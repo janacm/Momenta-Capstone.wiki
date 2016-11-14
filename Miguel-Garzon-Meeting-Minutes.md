@@ -1,3 +1,49 @@
+##Customer Meeting 13: November 10
+
+**Upcoming Tasks**
+* Progress bar changes color upon completion 
+* New Bug 
+  * Crashing intermittently when adding time (only on Miguel's phone though) 
+    * Push to play store, and send bug report on crash 
+    * Logging huge amounts of time when calendar integration is on  
+* Check why interval is not popping up consistently  
+  * Might be because of the kind of alarm we're using… 
+  * Battery draining consideration  
+
+**Accomplishments**
+* Over snoozing 
+* Add testing video to presentation 
+* Jing recording  
+ 
+
+
+##Customer Meeting 13: November 3
+
+**This Past Week**
+* Vedha 
+  * Dashboard logic  
+* Khalid 
+  * Dashboard UI 
+* Joe 
+  * Awards 
+  * Working on building from Circle CI straight to play store  
+* Janac 
+  * Feedback from Tim 
+  * Decided on code freeze  
+* Nnamdi  
+  * Integration with google calendar 
+  * Team goals
+
+**Looking Forward**
+* Refine dashboard 
+* Deploy APK  
+* Circle CI to Play store push
+
+Customer Feedback
+* Overall productivity should show up first 
+* Will come for our demo  
+Code freeze end of this week 
+
 ##Customer Meeting 12: October 19
 
 * Update 
