@@ -1,3 +1,27 @@
+##Customer Meeting 14: November 24
+
+**Topics**
+* Status update  
+  * New link https://play.google.com/apps/testing/com.momenta_app 
+  * Large time logging bug done  
+  * Making progress with badges 
+  * Decided against continuous deployment  
+  * Espresso UI tests  
+* To Do  
+  * Landscape mode bug  
+  * Discuss open-source  
+  * Check why interval is not popping up accurately 
+    * Confirm on Zenhub  
+  * Why are our tests passing, but then features breaking (Google integration) 
+    * Try catching exception on execute()  
+  * Investigate other ways to upload straight  
+  * Create new APK from prod, update version code in build.gradle  
+* Demo 
+  * Show espresso tests during demo  
+  * Show google integrations  
+  * Present process, Github etc.  
+  * Should have a business meeting 
+
 ##Customer Meeting 13: November 10
 
 **Upcoming Tasks**
