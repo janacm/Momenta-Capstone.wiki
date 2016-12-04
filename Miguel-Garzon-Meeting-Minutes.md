@@ -1,3 +1,32 @@
+##Customer Meeting 15: December 1
+
+**This week's progress**
+* Joe  
+  * Pushing APK to the play store  
+    * This is done through CircleCI  
+    * On the automatic build of Production  
+  * Does not need keystore anymore  
+  * Some bug fixing 
+* Landscape bug 
+  * Fixed by khalid  
+* More testing  
+* Documentation 
+  * Is there a sample setup documentation on the wiki  
+  * How To Develop Guide, listing what technologies is needed and etc. 
+* Future Plans 
+  * Issues on backlog with Github  
+  * Keep Miguel involved  
+  * Can do the Heuristic evaluation on UI  
+* Miguel Usage 
+  * Tracking progress running competition  
+  * No bugs, using calendar integration 
+  * Investors  
+    * See if we can get funding  
+    * Getting contributors as an open source 
+* Nnamdi  
+  * Lots of bug fixing  
+  * Gradually open up audience scope by moving to an open-beta
+
 ##Customer Meeting 14: November 24
 
 **Topics**
