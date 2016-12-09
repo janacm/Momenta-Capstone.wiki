@@ -1,3 +1,22 @@
+##Meeting 21: November 28
+
+**What was done last week**
+
+* Play store description update https://play.google.com/store/apps/details?id=com.momenta_app
+* Unit tests by Nnamdi
+* Uncommitted fixes from Khalid
+* Badges by Joe
+
+**What needs to be done before final demo?**
+
+* Remaining bugs
+* Need to commit the fix for the dashboard rotation issue
+* Review Zenhub
+* Vedha will post Badges 
+* UI Clean up by Khalid
+* When to have post-demo meeting?
+
+
 ##Meeting 20: November 21
 
 **To-Do List**
