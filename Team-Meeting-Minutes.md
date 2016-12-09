@@ -1,3 +1,19 @@
+##Meeting 20: November 21
+
+**To-Do List**
+* Fix play store description
+* Need to fix bug when rotating screen and swiping
+  * Nnamdi & Khalid may know why this is happening
+* Send Vedha APK
+* Icons, Badges
+  * Khalid, Joe & Vedha
+* Leftover features
+  * Autocomplete
+    * Janac
+  * Inspirational Quotes
+  * Onboarding
+    * Vedha
+
 ##Meeting 19: November 7
 
 **Looking Ahead**
