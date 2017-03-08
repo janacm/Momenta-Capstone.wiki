@@ -4,9 +4,9 @@ Make sure that if you do add a quote, to add the appropriate index number in fro
 
 ex) If you have a quote such as "this is an example quote" and your existing quote array looked like this:
 
-<item> 1this is this first quote </item>
-<item> 2this is this second quote </item>
-<item> 3this is this third quote </item>
+.item> 1this is this first quote </item>
+.item> 2this is this second quote </item>
+.item> 3this is this third quote </item>
 
 The new quote should be inserted as:
 
